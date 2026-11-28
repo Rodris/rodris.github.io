@@ -7,6 +7,7 @@ Site do desenvolvedor: página inicial, políticas de privacidade dos jogos e `a
 - Repositório: https://github.com/Rodris/rodris.github.io (push por SSH: `git@github.com:Rodris/rodris.github.io.git`)
 - Site: https://rodris.github.io
 - **Política de privacidade do Growall** (Play Console): https://rodris.github.io/growall/privacy.html
+- **Política de privacidade do Ligato** (Play Console): https://rodris.github.io/ligato/privacy.html
 - **Site do desenvolvedor** (Play Console e AdMob): https://rodris.github.io
 - **app-ads.txt**: https://rodris.github.io/app-ads.txt — o AdMob o procura na raiz do site do
   desenvolvedor; por isso o site é o *site de usuário* (repositório `rodris.github.io`).
