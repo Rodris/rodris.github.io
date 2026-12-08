@@ -3,25 +3,91 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rodris Games</title>
+<title>Rodris Studio – Mobile games</title>
+<meta name="title-en" content="Rodris Studio – Mobile games">
+<meta name="title-pt-BR" content="Rodris Studio – Jogos para celular">
+<meta name="description" content="Independent mobile games by Rodris Studio: Growall, a fast arcade game, and Ligato, a calm puzzle.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rodris Studio">
+<meta property="og:title" content="Rodris Studio – Mobile games">
+<meta property="og:description" content="Quick games for any break. Play Growall on Google Play.">
+<meta property="og:url" content="https://rodris.github.io/">
+<meta property="og:image" content="https://rodris.github.io/img/growall/og.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.png">
 <link rel="stylesheet" href="style.css">
+<script src="lang.js"></script>
 </head>
 <body>
-<main>
-  <h1>Rodris Games</h1>
-  <p class="muted">Independent mobile games.</p>
-  <ul class="games">
-    <li>
-      <h3>Growall</h3>
-      <p>A wall grows across the board and you steer it around obstacles and itself.</p>
-      <a href="growall/privacy.html">Privacy Policy / Política de Privacidade</a>
-    </li>
-    <li>
-      <h3>Ligato</h3>
-      <p>A calm puzzle: take each piece to the node of its color, one move at a time, along the links between them.</p>
-      <a href="ligato/privacy.html">Privacy Policy / Política de Privacidade</a>
-    </li>
-  </ul>
-</main>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="index.html"><img src="img/logo.webp" alt="">Rodris Studio</a>
+    <button class="switch" type="button"><span class="en">Português</span><span class="pt">English</span></button>
+  </header>
+
+  <img class="banner" src="img/banner.webp" srcset="img/banner_800.webp 800w, img/banner.webp 1600w"
+    sizes="(max-width: 1080px) 100vw, 1040px" alt="Rodris Studio: Growall, Ligato" width="1600" height="563">
+
+  <section class="hero">
+    <h1 class="en">Quick games for <em>any break</em>.</h1>
+    <h1 class="pt">Jogos rápidos para <em>qualquer pausa</em>.</h1>
+    <p class="en">Independent mobile games, easy to learn and hard to put down.</p>
+    <p class="pt">Jogos independentes para celular, fáceis de aprender e difíceis de largar.</p>
+  </section>
+
+  <section class="grid">
+    <article class="game">
+      <a href="growall/index.html"><img class="cover" src="img/growall/feature.webp" alt="Growall" width="1024" height="500"></a>
+      <div class="body">
+        <div class="head">
+          <img src="img/growall/icon.webp" alt="" width="56" height="56">
+          <div>
+            <h2>Growall</h2>
+            <div class="genre">Arcade</div>
+          </div>
+        </div>
+        <p class="en">Your wall never stops growing. Steer it around the obstacles and never crash into yourself.</p>
+        <p class="pt">Sua parede nunca para de crescer. Desvie dos obstáculos e nunca bata em você mesmo.</p>
+        <div class="actions">
+          <a class="badge" href="https://play.google.com/store/apps/details?id=com.rodris.growall&amp;referrer=utm_source%3Dsite%26utm_medium%3Dhome">
+            <img class="en" src="img/badge_en.png" alt="Get it on Google Play">
+            <img class="pt" src="img/badge_pt.png" alt="Disponível no Google Play">
+          </a>
+          <a class="more" href="growall/index.html"><span class="en">See more →</span><span class="pt">Saiba mais →</span></a>
+        </div>
+      </div>
+    </article>
+
+    <article class="game">
+      <span class="ribbon"><span class="en">Coming soon</span><span class="pt">Em breve</span></span>
+      <img class="cover" src="img/ligato/feature.webp" alt="Ligato" width="1024" height="500">
+      <div class="body">
+        <div class="head">
+          <img src="img/ligato/icon.webp" alt="" width="56" height="56">
+          <div>
+            <h2>Ligato</h2>
+            <div class="genre"><span class="en">Puzzle</span><span class="pt">Quebra-cabeça</span></div>
+          </div>
+        </div>
+        <p class="en">Bring every piece to a home of its color. A calm puzzle of planning moves, with over 2,000 levels.</p>
+        <p class="pt">Leve cada peça à casa da sua cor. Um quebra-cabeça calmo de planejar jogadas, com mais de 2.000 fases.</p>
+        <div class="actions">
+          <span class="small"><span class="en">Coming soon to Google Play.</span><span class="pt">Em breve na Google Play.</span></span>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <footer class="foot">
+    <span>© 2026 Rodris Studio · <a href="mailto:rodris.gamedev@gmail.com">rodris.gamedev@gmail.com</a></span>
+    <span>
+      <span class="en">Privacy:</span><span class="pt">Privacidade:</span>
+      <a href="growall/privacy.html">Growall</a> ·
+      <a href="ligato/privacy.html">Ligato</a>
+    </span>
+  </footer>
+</div>
 </body>
 </html>
