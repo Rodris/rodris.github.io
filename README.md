@@ -1,12 +1,12 @@
 # Rodris Studio – site (GitHub Pages)
 
 Site do desenvolvedor e vitrine dos jogos: página inicial com um cartão por jogo, página de cada
-jogo lançado (`<jogo>/index.html`), políticas de privacidade e `app-ads.txt`.
+jogo (`<jogo>/index.html`), políticas de privacidade e `app-ads.txt`.
 
 ## Estrutura
 
-- `index.html`: cartões dos jogos. Jogo em teste fica com o selo "Em breve" e sem link da loja.
-- `<jogo>/index.html`: página do jogo (vídeo, recursos, capturas, botão da Play Store).
+- `index.html`: cartões dos jogos. Jogo em teste fica com o selo "Em breve" e sem link da loja (mas com o link da página dele, se já tiver uma).
+- `<jogo>/index.html`: página do jogo (vídeo, recursos, capturas, botão da Play Store). Em teste, "Em breve na Google Play" no lugar do botão (a do Ligato, até o lançamento).
 - `style.css`: estilo de todas as páginas, inclusive as políticas de privacidade.
 - `lang.js`: português ou inglês (escolha do visitante, senão o idioma do navegador). Cada texto
   aparece duas vezes, com as classes `en` e `pt`; os vídeos trocam de arquivo pelo idioma
@@ -16,7 +16,7 @@ jogo lançado (`<jogo>/index.html`), políticas de privacidade e `app-ads.txt`.
 - `img/banner.webp` (1600 px) e `img/banner_800.webp`: banner da página inicial, montado por
   `tools/banner.py` com o logo (`~/Projetos/RodrisStudio.png`) e as artes de destaque dos jogos.
   Jogo novo: acrescente a arte no script, gere o PNG e reduza para WebP com 1600 e 800 px.
-- `video/`: vídeo promocional reduzido a 540 px, sem som (cerca de 1 MB).
+- `video/`: vídeo promocional reduzido a 540 px, sem som (cerca de 1 MB). Os do Ligato saem do vídeo vertical do jogo (`store/videos/apresentacao-vertical-<pt|en>.mp4` no repositório dele), sem os 3 s finais (o "Grátis na Google Play"), a 30 quadros; as capturas, das da loja (`store/screenshots/`), reduzidas a 540×960.
 - Links da Play Store com `referrer=utm_source%3Dsite`, para as instalações vindas do site
   aparecerem nos relatórios de aquisição do Play Console.
 
